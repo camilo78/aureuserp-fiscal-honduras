@@ -1,0 +1,30 @@
+{
+    "name": "factunet/fiscal-honduras",
+    "description": "Facturación fiscal de Honduras (SAR): establecimientos, puntos de emisión, CAI, rangos autorizados, fecha límite de emisión y formato de factura según el Acuerdo 481-2017 y sus reformas",
+    "license": "MIT",
+    "version": "0.1.0",
+    "authors": [
+        {
+            "name": "FactuNet"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Factunet\\FiscalHonduras\\FiscalHondurasServiceProvider"
+            ],
+            "aliases": {}
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Factunet\\FiscalHonduras\\": "src/",
+            "Factunet\\FiscalHonduras\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Factunet\\FiscalHonduras\\Tests\\": "tests/"
+        }
+    }
+}
