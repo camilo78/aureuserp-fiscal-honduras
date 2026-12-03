@@ -47,7 +47,7 @@ class FiscalHondurasServiceProvider extends PackageServiceProvider
                     ->runsSeeders();
             })
             ->hasUninstallCommand(function (UninstallCommand $command) {})
-            ->icon('heroicon-o-document-check');
+            ->icon('fiscal-honduras');
     }
 
     public function packageRegistered(): void
